@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Eviltwin Guard</string>
+    <string name="ssid_label">SSID</string>
+    <string name="security_label">Security</string>
+    <string name="scan_button">Scan Wi-Fi Networks</string>
+    <string name="evil_twin_detected">Evil Twin Detected</string>
+    <string name="multiple_networks">Multiple networks found with SSID:</string>
+    <string name="wifi_scan_failed">Failed to start scan</string>
+    <string name="permissions_denied">Permissions denied</string>
+    <string name="details">Details</string>
+    <string name="network_name">SSID</string>
+    <string name="security_type">WPA2</string>
+    <string name="unknown_network">Unknown Network</string>
+    <string name="risk_high">Risk: High</string>
+    <string name="risk_low">Risk: Low</string>
+
+</resources>
